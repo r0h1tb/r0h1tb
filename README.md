@@ -24,12 +24,12 @@ I finish things. Give me a broken service or a bug nobody has picked up: I'll fi
 **In review**
 
 <!-- review starts -->
+[channel-web #18](https://github.com/cards-pilot-estate/channel-web/pull/18) check the internal facts for the same application id <sub>Dec 4</sub><br>
 [spring-security #20175](https://github.com/spring-projects/spring-security/pull/20175) Add reactive @Secured and JSR-250 method security <sub>Nov 26</sub><br>
 [axios #11509](https://github.com/axios/axios/pull/11509) send form-data package bodies instead of "[object FormData]" <sub>Nov 25</sub><br>
 [prometheus #20568](https://github.com/prometheus/prometheus/pull/20568) drop untyped metrics and too coarse histograms instead of rejecting the request <sub>Nov 25</sub><br>
 [langchain4j #7302](https://github.com/langchain4j/langchain4j/pull/7302) MongoDB Atlas: map negated And, Or and Not filters to $nor <sub>Nov 25</sub><br>
-[spring-ai #7445](https://github.com/spring-projects/spring-ai/pull/7445) Escape punctuation in Redis TAG filter values <sub>Nov 22</sub><br>
-[go-git #2645](https://github.com/go-git/go-git/pull/2645) repository, Prefer refs to abbreviated ids in ResolveRevision <sub>Nov 22</sub>
+[spring-ai #7445](https://github.com/spring-projects/spring-ai/pull/7445) Escape punctuation in Redis TAG filter values <sub>Nov 22</sub>
 <!-- review ends -->
 
 </td></tr></table>
@@ -44,5 +44,5 @@ I finish things. Give me a broken service or a bug nobody has picked up: I'll fi
 <!-- building ends -->
 
 <!-- totals starts -->
-<sub>60 fixes merged into 22 projects · 22 in review · kept current daily by [a script](build_readme.py), not by hand</sub>
+<sub>60 fixes merged into 22 projects · 23 in review · kept current daily by [a script](build_readme.py), not by hand</sub>
 <!-- totals ends -->
