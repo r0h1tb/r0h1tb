@@ -36,7 +36,7 @@
 <circle cx="253.8" cy="163.0" r="2" fill="#4d5560"/>
 <circle cx="276.1" cy="163.0" r="4.5" fill="#f0a43a"/>
 <text x="0" y="198.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#f0f6fc">docling</text>
-<text x="206" y="198.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#9198a1">71k</text>
+<text x="206" y="198.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#9198a1">72k</text>
 <text x="880" y="198.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#9198a1">3</text>
 <line x1="236" y1="194.0" x2="820" y2="194.0" stroke="#262c36" stroke-dasharray="1 4"/>
 <line x1="485.6" y1="189.0" x2="619.4" y2="189.0" stroke="#4d5560" stroke-width="2" stroke-linecap="round"/>
