@@ -22,7 +22,7 @@
 <text x="206" y="104" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#656c76">stars</text>
 <text x="880" y="104" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#656c76">merged</text>
 <text x="0" y="137.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#f0f6fc">axios</text>
-<text x="206" y="137.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#9198a1">110k</text>
+<text x="206" y="137.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#9198a1">109k</text>
 <text x="880" y="137.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#9198a1">1</text>
 <line x1="236" y1="133.0" x2="820" y2="133.0" stroke="#262c36" stroke-dasharray="1 4"/>
 <line x1="236.0" y1="133.0" x2="289.5" y2="133.0" stroke="#4d5560" stroke-width="2" stroke-linecap="round"/>
@@ -49,7 +49,7 @@
 <circle cx="289.5" cy="189.0" r="2" fill="#4d5560"/>
 <circle cx="347.5" cy="189.0" r="4.5" fill="#9198a1"/>
 <text x="0" y="229.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#f0f6fc">prometheus</text>
-<text x="206" y="229.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#9198a1">68k</text>
+<text x="206" y="229.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#9198a1">69k</text>
 <text x="880" y="229.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#9198a1">4</text>
 <line x1="236" y1="225.0" x2="820" y2="225.0" stroke="#262c36" stroke-dasharray="1 4"/>
 <line x1="739.8" y1="225.0" x2="744.2" y2="225.0" stroke="#4d5560" stroke-width="2" stroke-linecap="round"/>
@@ -124,7 +124,7 @@
 <circle cx="610.5" cy="413.0" r="2" fill="#4d5560"/>
 <circle cx="623.8" cy="413.0" r="4.5" fill="#9198a1"/>
 <text x="0" y="453.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#f0f6fc">langchain4j</text>
-<text x="206" y="453.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#9198a1">13k</text>
+<text x="206" y="453.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#9198a1">14k</text>
 <text x="880" y="453.0" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#9198a1">1</text>
 <line x1="236" y1="449.0" x2="820" y2="449.0" stroke="#262c36" stroke-dasharray="1 4"/>
 <line x1="307.3" y1="449.0" x2="311.8" y2="449.0" stroke="#4d5560" stroke-width="2" stroke-linecap="round"/>
