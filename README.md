@@ -39,7 +39,7 @@ I finish things. Give me a broken service or a bug nobody has picked up: I'll fi
 <!-- building starts -->
 [splitlint](https://github.com/r0h1tb/splitlint) finds the Unicode bugs in RAG text splitters <sub>updated Sep 9</sub><br>
 [plumb](https://github.com/r0h1tb/plumb) makes AI coding agents prove a task is actually done <sub>updated Aug 16</sub><br>
-[r0h1tb.github.io](https://github.com/r0h1tb/r0h1tb.github.io) my site: a failure lab, retrieval with evals <sub>updated Oct 7</sub><br>
+[r0h1tb.github.io](https://github.com/r0h1tb/r0h1tb.github.io) my site: a failure lab, retrieval with evals <sub>updated Dec 23</sub><br>
 [raged](https://github.com/lexasub/raged/pulls?q=is%3Apr+author%3Ar0h1tb+is%3Amerged) code search for AI agents, 25 of my PRs merged
 <!-- building ends -->
 
