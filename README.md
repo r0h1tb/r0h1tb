@@ -11,12 +11,12 @@ I finish things. Give me a broken service or a bug nobody has picked up: I'll fi
 **Merged upstream**
 
 <!-- merged starts -->
+[axios #11509](https://github.com/axios/axios/pull/11509) send form-data package bodies instead of "[object FormData]" <sub>Dec 28</sub><br>
 [openevolve #708](https://github.com/algorithmicsuperintelligence/openevolve/pull/708) keep evaluations that return an integer too large for a float <sub>Dec 26</sub><br>
 [unstructured #4451](https://github.com/Unstructured-IO/unstructured/pull/4451) extract &lt;details&gt;/&lt;summary&gt; content instead of discarding it <sub>Dec 25</sub><br>
 [openevolve #689](https://github.com/algorithmicsuperintelligence/openevolve/pull/689) do not crash logging a new best when combined_score is not a number <sub>Dec 21</sub><br>
 [goreleaser #7431](https://github.com/goreleaser/goreleaser/pull/7431) escape #$ and #@ in descriptions <sub>Dec 20</sub><br>
-[platform-gitops #14](https://github.com/cards-pilot-estate/platform-gitops/pull/14) CLAUDE.md points at the project scope rule <sub>Dec 2</sub><br>
-[sim-comms #10](https://github.com/cards-pilot-estate/sim-comms/pull/10) CLAUDE.md points at the project scope rule <sub>Dec 2</sub>
+[platform-gitops #14](https://github.com/cards-pilot-estate/platform-gitops/pull/14) CLAUDE.md points at the project scope rule <sub>Dec 2</sub>
 <!-- merged ends -->
 
 </td><td valign="top" width="50%">
@@ -44,5 +44,5 @@ I finish things. Give me a broken service or a bug nobody has picked up: I'll fi
 <!-- building ends -->
 
 <!-- totals starts -->
-<sub>64 fixes merged into 22 projects · 27 in review · kept current daily by [a script](build_readme.py), not by hand</sub>
+<sub>65 fixes merged into 22 projects · 26 in review · kept current daily by [a script](build_readme.py), not by hand</sub>
 <!-- totals ends -->
